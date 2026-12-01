@@ -38,6 +38,14 @@ const SITE_CONFIG = {
   /* ── Audio tracks ─────────────────────────────────────── */
   TRACKS: [
     {
+      title:       'Gaia',
+      game:        'Adventure',
+      gameUrl:     '',
+      genre:       'Cinematic / Orchestral',
+      durationStr: '2:04',
+      src:         'Gaia.wav',
+    },
+    {
       title:       'Stalwart Blade',
       game:        'Strategy',
       gameUrl:     '',
@@ -68,14 +76,6 @@ const SITE_CONFIG = {
       genre:       'Electronic Hybrid',
       durationStr: '1:35',
       src:         'ThePlains.wav',
-    },
-    {
-      title:       'Reconnaissance',
-      game:        'Bullet Hell',
-      gameUrl:     '',
-      genre:       'Electronic',
-      durationStr: '2:08',
-      src:         'recon.wav',
     },
   ],
 
